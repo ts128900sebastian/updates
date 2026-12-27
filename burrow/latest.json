@@ -1,0 +1,9 @@
+{
+  "version": "0.4.1",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMGlLQktVTVU3WjB1Y1cwTndKREVhTXg1RXhRdjV0dzRNTHJBRzBZUWJOcGlIOE9yQ3IzK3RZWVg1dUVGd0RrcUxLWGZSaEhjVldNT0RSNGxSUkRORTFaRGpyVFVJMFEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDAzMTg2CWZpbGU6QnVycm93XzAuNC4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQuMQpQWkZXUmN0VDBsYXRlT2ZidEV5d3o4SWhJZW1aWStoRElXZFZyMzN1dzZiUENpdGVDZUIrdnJUOTA0aTRkNk04OUZjbG9makNyL0dOWTM3TjBEZGtDdz09Cg==",
+      "url": "https://raw.githubusercontent.com/ts128900sebastian/updates/main/burrow/Burrow_0.4.1_x64-setup.exe"
+    }
+  }
+}
