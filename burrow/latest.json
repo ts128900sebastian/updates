@@ -1,9 +1,9 @@
 {
-  "version": "0.4.2",
+  "version": "0.5.0",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMGlLQktVTVU3WnlCMXNEMGpwT3E1akJoVmI1Z3NSYm5TVkNaVFVsVXdlVjV3ZlJVam0zMkNKZGtlbzRvbWhxRmkzOGtabDlXNTduclUvVjJXUFhSbVVVOU1abWtrT0FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDA0MTYwCWZpbGU6QnVycm93XzAuNC4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQuMgpkbWJmMU1QV1BXU0xCTXJTV1h0K0hCS3RlbW9BTHFFQmFZMzFrNTJOakxXK3MwYmdKSEhmQWNNVkpKb21yeWRuaVYvOGpzYm1qdUh3VXdKNTRnQ09CUT09Cg==",
-      "url": "https://raw.githubusercontent.com/ts128900sebastian/updates/main/burrow/Burrow_0.4.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMGlLQktVTVU3Wng2RkhwTWtQOU1FMTNlR29PVXNZenp0MHJrSEw3bFZLdlMxUit4aWVmdXhCNWFXZi9PVWdGT2ZqNFUvK3ZZbHhEYS9FK1BHTEhZQXdGOEthcDFOVkFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDI2MDMzCWZpbGU6QnVycm93XzAuNS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuMApmYW9RT2FIQzBoamlINFpyeE12aHE1clJwbzI1SnlDNU1pR3lvNHhYZUp3enVpQ3ZUdzlyQUROd2NTaXJTTGNGb0NQOTBieWRscjlIVm9SMTF1NlNDZz09Cg==",
+      "url": "https://raw.githubusercontent.com/ts128900sebastian/updates/main/burrow/Burrow_0.5.0_x64-setup.exe"
     }
   }
 }
