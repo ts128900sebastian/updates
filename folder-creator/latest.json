@@ -1,9 +1,9 @@
 {
-  "version": "2.1.0",
+  "version": "2.2.0",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSmlsb1BSZllRS0NrM2V3aFROTXZvVTVVMzZTN0ZqMkQ1QkdNQlRsNGszQVgyM0lHVHNpWnJuTkdoMW1GeURhaHFEV0FpRjhiRktVdnVwOG5RYmtTaUFZQzZITG1rUWd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA1NzE2CWZpbGU6TmV3IFBhdGllbnQgRm9sZGVyIENyZWF0b3JfMi4xLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMS4wCnltOExpOXNqdWZZNWxtVEY2cU5zR0RWaU5JOXdDc2pVY294aE0reFhaQXFuTSsySENwNml4cTluVkNPMDZaaG5Jb21QN0FzMTgrcjlVcmJBMmx2WkRnPT0K",
-      "url": "https://raw.githubusercontent.com/ts128900sebastian/updates/main/folder-creator/New%20Patient%20Folder%20Creator_2.1.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSmlsb1BSZllRS0xTelcwR1pZNVNKZkZ6WnlzRDVjVjliZFBJWUNFVVRtbVV6UXRLMzBCWGFmdVJGdml3eFdxRjZJcUFSR09qaUxGM2dzMWFjeGVnT3BlbDJCU0JFTkFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA3NDk1CWZpbGU6TmV3IFBhdGllbnQgRm9sZGVyIENyZWF0b3JfMi4yLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMi4wCkFuMEdkZ1Z2WTNOb3VxNWt6L2VWMmswb3VrTVNLUFczZjYydDUyZDRXemFPZXM5R01QRjFXMEQycE1rN0R2M2RLWHpJQnNidkVGRkpzOVh0MTNvT0R3PT0K",
+      "url": "https://raw.githubusercontent.com/ts128900sebastian/updates/main/folder-creator/New%20Patient%20Folder%20Creator_2.2.0_x64-setup.exe"
     }
   }
 }

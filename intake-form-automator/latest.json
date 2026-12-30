@@ -1,9 +1,9 @@
 {
-  "version": "3.1.0",
+  "version": "3.2.0",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSmlsb1BSZllRS09nQ20vWko2UXRXWnl6V2dKdzh6UXZpTkhTdTRia2poRUVxZXlSMGREaDU2VzY5Ry9scXdlVWw3L2xtZDhDdkxmanljNGsva3ZWamV4ejJrV0pKc0FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA2MDY3CWZpbGU6SW50YWtlIEZvcm0gQXV0b21hdG9yXzMuMS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjozLjEuMApOU3o4UGk2ZytTSUFNWjhPbk5zNitZM1ZIaWwwTm9ZY1NTM3hUSERGK1JmL0ZnMzRyTGo3MzNqT0RySCsyTTdqeUZobEJoN0NidDI0MUZOYmtqSTBCZz09Cg==",
-      "url": "https://raw.githubusercontent.com/ts128900sebastian/updates/main/intake-form-automator/Intake%20Form%20Automator_3.1.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSmlsb1BSZllRS0R3RlU1eXQ4ZG4vTHgvQ3ZwQVNCUnM4MDJyRkNndGNpcjd3UjUrV253UlZ4VDkxejZTNlMzUGRpaUJkOFlvOWpLT0lGSlBROHV5UElUcUs3cFpQWndjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA3NzIzCWZpbGU6SW50YWtlIEZvcm0gQXV0b21hdG9yXzMuMi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjozLjIuMAowQi9wUWtoSmFpZEhkNTBRRFVmRFhtcUJ1K3d0STRIUHZZRHh6OXV0dUE4M0JMUHoyd1J5ckhrWE00WHk2U1RUZDRJWmIyS3Z2TlpYU2ljWktmMVVDQT09Cg==",
+      "url": "https://raw.githubusercontent.com/ts128900sebastian/updates/main/intake-form-automator/Intake%20Form%20Automator_3.2.0_x64-setup.exe"
     }
   }
 }
