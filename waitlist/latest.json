@@ -1,0 +1,9 @@
+{
+  "version": "2.1.0",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSmlsb1BSZllRS1AyYW5JY21TRHpRSTJ6NXVCL3RXb3p5MHlUcWc3M3hDL0VlelEzeTE4clBFVEhLcmxsa1E0OFBpRG5PdFhkVHRZd1gva2JEWTloQUlXWlRLK0pUbFFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjEwMDQyCWZpbGU6VGhlIFdhaXRsaXN0XzIuMS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjEuMAovN1JFZGQ2LzNRR2FwZjU5T1JpTmtBWW9YUmswaEg1NXhUZnlDVVZXbkRoRE9GK1lVQTkrNHBIcG14ZmFoN3RseWJXSy9Zb3J4NURSSENlanVpL2VDQT09Cg==",
+      "url": "https://raw.githubusercontent.com/ts128900sebastian/updates/main/waitlist/The%20Waitlist_2.1.0_x64-setup.exe"
+    }
+  }
+}
