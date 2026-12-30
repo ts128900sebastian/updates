@@ -1,9 +1,9 @@
 {
-  "version": "2.1.1",
+  "version": "2.1.2",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSmlsb1BSZllRS0ZFRDQyZnZnQXdScHMwSFBHQS90OC9uaDNMMlhrRzZuMFJLNTVNQzZmTzdUZk9BdEIxYmFVVXVzY3RhMVREbkRTWkYrbWNITUlQR0NxdWIrUWh4d3dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTY4MDI3CWZpbGU6WC1SYXkgVHJhbnNmZXIgVXRpbGl0eV8yLjEuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4xLjEKeFROWGhpZkJLNERqM3h0akw1a0FLc0g0QS9adCtmZ1ZWMzZDeXExcGtsdjcxWkpac29UTWt1Y2NWOXRzQksybGQ2Sk9SY0RYeHFPYTRiSkhpUVBkQ2c9PQo=",
-      "url": "https://raw.githubusercontent.com/ts128900sebastian/updates/main/xray-transfer/X-Ray%20Transfer%20Utility_2.1.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSmlsb1BSZllRS0NHYmU1SVZyRWZpd2tVMFFpRy84MFpNbnREakNnMC9uRUdSaE1tNkVZNFFhV1RPZGI1VklYUG5jVDBnL0tmNVdTS1F1bnY4WTNRbkRWNUNPakY5VWdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTk5MTU2CWZpbGU6WC1SYXkgVHJhbnNmZXIgVXRpbGl0eV8yLjEuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4xLjIKSVRUd2hUcnRpdHNGM0M2QVlQc2V0ZGNxQWp5ZSt4RXFUeUkxVitpa0xYRmdKUUZwdUd1Y0NhcW9yWmJBSGgwbFlUa0lOMC9KZldsOWE5MEVseU56QWc9PQo=",
+      "url": "https://raw.githubusercontent.com/ts128900sebastian/updates/main/xray-transfer/X-Ray%20Transfer%20Utility_2.1.2_x64-setup.exe"
     }
   }
 }
