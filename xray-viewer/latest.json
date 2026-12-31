@@ -1,13 +1,13 @@
 {
-  "version": "2.1.0",
+  "version": "2.1.1",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSmlsb1BSZllRS0ZHM3BOZlQvSExYZFV4cUhwVlJscHRiaW1DTitCR0RmdzZqR2dTRmlVZDd3enNNeUg0bzhsazlRTVgyMWdpaTBYTXU4S1FsUkFGdlZRTm9Ha0dMdEE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjkzNDk1CWZpbGU6WC1SYXkgVmlld2VyXzIuMS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjEuMApCY2lVdXhrNm5xTEpVT01VeUF1bmx2Slg3aFRnLytrT1ZXUklweDE2SHZ0cWxwYVgwZ1Y3TU5GTWNNRXdmeW9pS3ZQWVp4UnB5QzhoM2F3Q1RGT2tCUT09Cg==",
-      "url": "https://raw.githubusercontent.com/ts128900sebastian/updates/main/xray-viewer/X-Ray%20Viewer_2.1.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSmlsb1BSZllRS01oL045bFdHOEVsVmxLcEZTc25qSlZsNkRIY2EzQ2x4RUttNk5CQUhsTXFRN0lPTVRXMW1FREV0cGp1aTJ5V203YkFoc012YkdvWWhuNldQanorM1FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njk3MTQ5CWZpbGU6WC1SYXkgVmlld2VyXzIuMS4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjEuMQp3RmFRNGRBeGFMR1Z2R2dHdWtOa29sT0hyMnZaWmJyekVEdkphaWpPK3pjNG85VUhaNWlTMFY2WmQxOFREQWpQTlc5YUVCaXVkVjEvVldmcmFPWnpCdz09Cg==",
+      "url": "https://raw.githubusercontent.com/ts128900sebastian/updates/main/xray-viewer/X-Ray%20Viewer_2.1.1_x64-setup.exe"
     },
     "windows-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSmlsb1BSZllRS00xcGZqalQvM0M0QzdVVGZGYlYyNzc1K1JiOWthcGtqNTljdGgvSmpSek8vSGVRaFRBaTd3TDJYRlV6dDdrMlI5WFgvQ1JUbW1NM1FPS3FLNUVFRFFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjkzODYxCWZpbGU6WC1SYXkgVmlld2VyXzIuMS4wX2FybTY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMS4wCldmdWFOOXR0R0hIaGl5UjlkQnZVcXJKRTJCN3JUZFZ3aU84M2tWUmQ4eXRIWVlTNWJ1aWZjblErVVlrRkVMOXcxRnVsQXFyd2wzZEUzMzZjdUNHMkJnPT0K",
-      "url": "https://raw.githubusercontent.com/ts128900sebastian/updates/main/xray-viewer/X-Ray%20Viewer_2.1.0_arm64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSmlsb1BSZllRS0JWL3gvSjRBUzBkR2V2bUpVa3JTeUpQU3lEcFExOS9xaEhVbmlpbGQ3RVFHNURJRmdiQU1ORzdkUFg4a25uZzM0YjQyZXdZajJkbzdvYTdwTW9IS1FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njk3NTk3CWZpbGU6WC1SYXkgVmlld2VyXzIuMS4xX2FybTY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMS4xCkZoWFkreVBwTnpVWW5FaSs3a0N0QXY0RVhxKzkrQXhMaGRuUXV4ekJKdkdER3BlcjhKRUV6N1p6ZmNZaDZlOWNqeUZjeXc3UkVyYnJSR1RwRUtrREJRPT0K",
+      "url": "https://raw.githubusercontent.com/ts128900sebastian/updates/main/xray-viewer/X-Ray%20Viewer_2.1.1_arm64-setup.exe"
     }
   }
 }
